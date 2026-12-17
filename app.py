@@ -4,6 +4,7 @@ import hashlib
 import io
 import os
 
+import pytesseract
 import streamlit as st
 from PIL import Image
 from streamlit.errors import StreamlitSecretNotFoundError
