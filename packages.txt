@@ -1,0 +1,3 @@
+tesseract-ocr
+fonts-dejavu-core
+fonts-noto-core

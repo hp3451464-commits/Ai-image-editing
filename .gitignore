@@ -1,0 +1,13 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+data/
+**/data/
+.env
+**/.env
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+*.sqlite3
+*.db
+mannvahan-menu-ai/
